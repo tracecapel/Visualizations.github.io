@@ -1,0 +1,62 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif; /* A clean, sans-serif font */
+    background-color: #f4f4f9; /* Light background color */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Make the body take up the full viewport height */
+    padding: 20px;
+}
+
+/* Chart Container */
+#chartContainer {
+    width: 80%;  /* Set the chart container width to 80% of the page */
+    max-width: 900px;  /* Limit the width */
+    height: 500px;  /* Set a fixed height for the chart */
+    margin-bottom: 20px;  /* Add some space below the chart */
+    border: 1px solid #ddd;  /* Optional: border around the chart */
+    background-color: #fff; /* White background */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);  /* Add some shadow for better visibility */
+}
+
+/* Button Styling */
+button {
+    background-color: #4CAF50;  /* Green background */
+    color: white;  /* White text */
+    border: none;  /* Remove border */
+    padding: 10px 20px;  /* Add some padding */
+    margin: 10px;  /* Space between buttons */
+    font-size: 16px;  /* Text size */
+    cursor: pointer;  /* Change the cursor to pointer on hover */
+    border-radius: 5px;  /* Rounded corners */
+    transition: background-color 0.3s;  /* Smooth transition for hover effect */
+}
+
+/* Hover effect for buttons */
+button:hover {
+    background-color: #45a049;  /* Darker green when hovered */
+}
+
+/* MSE Text Styling */
+#MSE {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 20px;
+}
+
+/* Center the button group */
+button#resetButton, button#startButton {
+    width: 150px;  /* Same width for both buttons */
+}
+
+
